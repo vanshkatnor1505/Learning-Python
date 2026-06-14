@@ -1,6 +1,6 @@
 # program to count the number of zeroes in tuple given by user
 
-# intializing empty tuple (optional step using for better understanding of type conversion)
+# intializing empty tuple (optional step using to perform application of type conversion)
 tuple_ = ()
 
 # converting tuple to list using type conversion because tuple are immutable 
