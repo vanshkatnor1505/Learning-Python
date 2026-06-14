@@ -6,4 +6,3 @@ In this phase following things are included :
 3. Sets in python.
 4. Properties of sets.
 5. Operations on sets.
-
