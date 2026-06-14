@@ -6,6 +6,7 @@ tuple_ = ()
 # converting tuple to list using type conversion because tuple are immutable 
 temp = list(tuple_)
 
+
 # getting total number of elemnts to be stored 
 total_elements = int(input("Enter total number of elements in tuple : "))
 
