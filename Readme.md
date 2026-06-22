@@ -27,3 +27,35 @@ The goal is to build strong programming fundamentals and improve coding skills t
 ---
 
 # 📂 Repository Structure
+Learning-Python/
+│
+├── Phase_One/
+│ └── Python Fundamentals
+│
+├── Phase_Two/
+│ └── Core Python Concepts
+│
+├── Phase_Three/
+│ └── Problem Solving & Practice
+│
+├── Phase_Four/
+│
+├── Phase_Five/
+│
+├── Phase_Six/
+│
+├── Phase_Seven/
+│
+├── Phase_Eight/
+│
+├── Phase_Nine/
+│
+├── Phase_Ten/
+│
+├── Phase_Eleven/
+│
+└── README.md
+
+
+
+
