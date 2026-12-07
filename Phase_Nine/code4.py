@@ -4,6 +4,7 @@
 # example donkey.txt
 # donkey is a good animal. donkey is very usefull for transporting goods.
 
+
 # opening text file to read its content
 with open("Phase_Nine/files/donkey.txt", "r") as f:
     content = f.read() 
