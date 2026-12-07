@@ -4,7 +4,7 @@
 # PYTHON\Phase_One> pip install numpy (command to install numpy module in command prompt)
 
 # importing the module
-import numpy as np 
+import numpy as np
 
 #using the module to create an array of 5 elements
 arr = np.array([1, 2, 3, 4, 5])
